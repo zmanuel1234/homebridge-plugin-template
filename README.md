@@ -81,7 +81,8 @@ and `npm run watch`, `test/hbConfig`, the homebridge-lib Eve types, `.vscode`, A
 
 Every Monday `.github/workflows/upstream-sync.yml` checks Homebridge's template (branch `latest`)
 and, when it has commits this one hasn't merged, opens an issue here listing them (or updates the
-open one); it closes the issue once they're merged. To merge them, resolve any conflicts in favour
+open one); it closes the issue at its next run after they're merged. To merge them, run the
+commands below, resolve any conflicts in favour
 of the stricter setup above, run `npm run verify`, and open a pull request merged with
 **Create a merge commit** (not squash), so the shared history continues:
 
