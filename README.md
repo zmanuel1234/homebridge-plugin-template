@@ -80,10 +80,10 @@ and `npm run watch`, `test/hbConfig`, the homebridge-lib Eve types, `.vscode`, A
 ### Keeping up with Homebridge's template
 
 Every Monday `.github/workflows/upstream-sync.yml` checks Homebridge's template (branch `latest`)
-and, when it has changed, opens a pull request from the `upstream-sync` branch. It needs
-**Settings → Actions → General → Allow GitHub Actions to create and approve pull requests**.
-Resolve any conflicts in favour of the stricter setup above, run `npm run verify`, and merge with
-**Create a merge commit** (not squash), so the shared history continues. To do it by hand:
+and, when it has commits this one hasn't merged, opens an issue here listing them (or updates the
+open one); it closes the issue once they're merged. To merge them, resolve any conflicts in favour
+of the stricter setup above, run `npm run verify`, and open a pull request merged with
+**Create a merge commit** (not squash), so the shared history continues:
 
 ```
 git remote add upstream https://github.com/homebridge/homebridge-plugin-template.git
