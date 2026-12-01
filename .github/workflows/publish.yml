@@ -74,6 +74,9 @@ jobs:
 
   build:
     needs: notes
+    # The template itself is never published to npm: its release only gets notes. ("attach" and
+    # "publish" need this job, so they are skipped with it.) Any other repository: runs as usual.
+    if: ${{ github.repository != 'zmanuel1234/homebridge-plugin-template' }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     outputs:
