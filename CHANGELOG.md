@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+Development only.
+
+- Releasing the template itself no longer tries to publish it to npm (its release only gets its notes); in any other repository the workflow is unchanged.
+
 ## 0.1.0 - 2026-12-01
 
 - Rebuilt on homebridge/homebridge-plugin-template, sharing its git history, with a stricter setup on top: oxlint, TypeScript 7, Homebridge 2 only, tests, a fully typed example and the shared workflows.
