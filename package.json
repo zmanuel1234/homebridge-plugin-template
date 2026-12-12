@@ -55,7 +55,7 @@
     "homebridge": "^2.0.0"
   },
   "dependencies": {
-    "homebridge-lib": "^8.1.5"
+    "homebridge-lib": "^9.0.1"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",
