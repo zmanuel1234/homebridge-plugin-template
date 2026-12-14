@@ -93,7 +93,7 @@ git merge upstream/latest
 
 ## Requirements
 
-- Homebridge 2 (2.0.0 or later).
+- Homebridge 2.5.1 or later.
 - Node.js 22, 24 or 26.
 
 ## Installation

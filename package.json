@@ -52,7 +52,7 @@
   ],
   "engines": {
     "node": "^22.19.0 || ^24.0.0 || ^26.0.0",
-    "homebridge": "^2.0.0"
+    "homebridge": "^2.5.1"
   },
   "dependencies": {
     "homebridge-lib": "^9.0.1"
