@@ -5,6 +5,7 @@
 Development only.
 
 - Releasing the template itself no longer tries to publish it to npm (its release only gets its notes); in any other repository the workflow is unchanged.
+- homebridge-lib 9 (for the Eve types), which needs Homebridge 2.5.1 or later, so the plugin now requires it too.
 
 ## 0.1.0 - 2026-12-01
 
